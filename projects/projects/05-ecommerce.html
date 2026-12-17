@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-commerce performance analytics — Islam Karam</title>
+<meta name="description" content="Twelve months of a store analysed end to end: channel efficiency, RFM segmentation, monthly cohort retention, an Excel model, a self-contained dashboard and a written report with five recommendations.">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head><body>
+<header class="site"><div class="wrap nav">
+  <a class="brand" href="../index.html"><span class="mark">IK</span> Islam Karam</a>
+  <span class="sp"></span>
+  <a class="link" href="../index.html">Home</a><a class="link on" href="../projects/index.html">Projects</a><a class="link" href="../about.html">About</a><a class="link" href="../contact.html">Contact</a>
+  <a class="btn btn-primary btn-sm" href="../assets/docs/Islam_Karam_CV.pdf">CV (PDF)</a>
+  <button class="menu-btn" aria-label="Menu">Menu</button>
+</div></header>
+<main>
+<section class="phero"><div class="wrap">
+  <p class="crumbs"><a href="../index.html">Home</a> / <a href="index.html">Projects</a> / Project 05</p>
+  <p class="eyebrow">Project 05</p>
+  <h1>E-commerce performance analytics</h1>
+  <p class="lead">Twelve months of a store analysed end to end: channel efficiency, RFM segmentation, monthly cohort retention, an Excel model, a self-contained dashboard and a written report with five recommendations.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="../demos/05-ecommerce/dashboard/index.html">Open the work</a>
+    <a class="btn btn-ghost" href="index.html">All projects</a>
+    <span class="badge ok" style="align-self:center">Built and tested</span>
+  </div>
+  <div class="tags"><span class="tag">RFM</span><span class="tag">cohort retention</span><span class="tag">CAC / ROAS</span><span class="tag">Excel model</span><span class="tag">dashboard</span></div>
+</div></section>
+
+<section style="padding-top:14px"><div class="wrap"><div class="grid2">
+  <div>
+    <h3 class="sub">What was built</h3>
+    <ul class="list"><li>Sessions are generated first and orders derived from the conversion rate, so the funnel and the order file can never disagree — the failure that makes most dashboards untrustworthy.</li><li>Returns are excluded from revenue and reported separately, because a returned order still costs the customer acquisition cost.</li><li>RFM by quintile with the segment rules written into the code, and a monthly cohort matrix computed from the same order file rather than a separate summary.</li><li>The dashboard is one HTML file with inline SVG charts: no CDN, no chart library, no network. It opens from disk and prints to PDF.</li></ul>
+  </div>
+  <div>
+    <h3 class="sub">What the run produced</h3>
+    <dl class="kv"><dt>Orders / customers</dt><dd>31,502 / modelled</dd><dt>Net revenue / AOV</dt><dd>SAR 6,929,480 / SAR 228</dd><dt>ROAS / CAC / repeat rate</dt><dd>4.37× / SAR 91 / 42.9%</dd><dt>Independent metric checks</dt><dd>26</dd></dl>
+    <div class="note" style="margin-top:22px"><b>What is real and what is not.</b> The store, its products and its customers are synthetic. The analysis method, the Excel model and the dashboard are real and every number is recomputed by a second script.</div>
+  </div>
+</div></div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="section-head"><h3 class="sub" style="font-size:24px">Screenshots from the actual run</h3></div>
+  <figure style="margin-bottom:24px"><img src="../assets/img/p05-dashboard.jpg" alt="The generated dashboard: revenue trend, channel efficiency, RFM, cohort retention and the tables behind them." loading="lazy"><figcaption>The generated dashboard: revenue trend, channel efficiency, RFM, cohort retention and the tables behind them.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap">
+  <div class="grid2">
+    <div><h3 class="sub">Documentation</h3><ul class="list"><li><a href="../demos/05-ecommerce/reports/REPORT.md">Report</a></li><li><a href="../demos/05-ecommerce/reports/model.xlsx">Excel model</a></li></ul></div>
+    <div><h3 class="sub">Next</h3><p style="color:var(--soft)">Continue to <a href="index.html">the project index</a>, or <a href="../contact.html">get in touch</a>.</p>
+    <p style="color:var(--soft);font-size:14.5px">Every figure on this page is read from the project’s own test-result files when the site is built, so a number cannot drift away from the run that produced it.</p></div>
+  </div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap row">
+  <div>Islam Karam — performance marketing, measurement and analytics. Built and tested, 2026.</div>
+  <div><a href="../contact.html">Contact</a> · <a href="../projects/index.html">Projects</a> · <a href="https://github.com/eslamkaram-eg">GitHub</a></div>
+</div></footer>
+<script src="../assets/js/site.js"></script>
+</body></html>
