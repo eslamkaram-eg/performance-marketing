@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketing tracking infrastructure — Islam Karam</title>
+<meta name="description" content="One event contract that produces correct GA4, Google Ads, Meta, TikTok and Snapchat payloads, with a consent gate, hashed identifiers, duplicate protection and a live event console.">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head><body>
+<header class="site"><div class="wrap nav">
+  <a class="brand" href="../index.html"><span class="mark">IK</span> Islam Karam</a>
+  <span class="sp"></span>
+  <a class="link" href="../index.html">Home</a><a class="link on" href="../projects/index.html">Projects</a><a class="link" href="../about.html">About</a><a class="link" href="../contact.html">Contact</a>
+  <a class="btn btn-primary btn-sm" href="../assets/docs/Islam_Karam_CV.pdf">CV (PDF)</a>
+  <button class="menu-btn" aria-label="Menu">Menu</button>
+</div></header>
+<main>
+<section class="phero"><div class="wrap">
+  <p class="crumbs"><a href="../index.html">Home</a> / <a href="index.html">Projects</a> / Project 01</p>
+  <p class="eyebrow">Project 01</p>
+  <h1>Marketing tracking infrastructure</h1>
+  <p class="lead">One event contract that produces correct GA4, Google Ads, Meta, TikTok and Snapchat payloads, with a consent gate, hashed identifiers, duplicate protection and a live event console.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="../demos/01-tracking/index.html">Open the work</a>
+    <a class="btn btn-ghost" href="index.html">All projects</a>
+    <span class="badge ok" style="align-self:center">Built and tested</span>
+  </div>
+  <div class="tags"><span class="tag">GTM blueprint</span><span class="tag">GA4</span><span class="tag">Meta CAPI</span><span class="tag">TikTok</span><span class="tag">Snapchat</span><span class="tag">SHA-256</span><span class="tag">consent mode</span></div>
+</div></section>
+
+<section style="padding-top:14px"><div class="wrap"><div class="grid2">
+  <div>
+    <h3 class="sub">What was built</h3>
+    <ul class="list"><li>A 12-event measurement plan declared once: each event has required parameters, a consent category and its destinations. Anything outside the schema is rejected in the console instead of landing in GA4 as (not set).</li><li>Personal data is normalised and SHA-256 hashed before it leaves the page; the raw values are stripped from the record, and the test suite scans the whole outbound payload list to prove it.</li><li>Conversion events carry one event_id across every platform, plus a stored dedupe key so a reload or a second tab cannot count the same booking twice.</li><li>A Google Tag Manager container blueprint (9 tags, 15 triggers, 17 variables) documents the production setup; it is a reference design, not an imported container.</li></ul>
+  </div>
+  <div>
+    <h3 class="sub">What the run produced</h3>
+    <dl class="kv"><dt>Automated checks</dt><dd>31 unit + 31 browser</dd><dt>Page load (local, headless Chrome)</dt><dd>50 ms</dd><dt>Destinations per conversion</dt><dd>5 platforms + GA4</dd><dt>Raw personal data in payloads</dt><dd>0</dd></dl>
+    <div class="note" style="margin-top:22px"><b>What is real and what is not.</b> No live GTM container, GA4 property or pixel ID exists: creating them needs the client’s own accounts. The payloads, the hashing, the dedupe and the QA are real and tested; the account is the part that is not.</div>
+  </div>
+</div></div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="section-head"><h3 class="sub" style="font-size:24px">Screenshots from the actual run</h3></div>
+  <figure style="margin-bottom:24px"><img src="../assets/img/p01-page.jpg" alt="The demo landing page at 1440 px: the booking form is the only conversion point, and the page is labelled as a demo brand throughout." loading="lazy"><figcaption>The demo landing page at 1440 px: the booking form is the only conversion point, and the page is labelled as a demo brand throughout.</figcaption></figure><figure style="margin-bottom:24px"><img src="../assets/img/p01-console.jpg" alt="The event console: every event, its status, and the destinations it reached. The skipped row at the top is a duplicate booking being dropped." loading="lazy"><figcaption>The event console: every event, its status, and the destinations it reached. The skipped row at the top is a duplicate booking being dropped.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap">
+  <div class="grid2">
+    <div><h3 class="sub">Documentation</h3><ul class="list"><li><a href="../demos/01-tracking/docs/EVENT-SPEC.md">Event specification</a></li><li><a href="../demos/01-tracking/docs/IMPLEMENTATION.md">Implementation guide</a></li><li><a href="../demos/01-tracking/docs/TEST-RESULTS.md">Test results</a></li></ul></div>
+    <div><h3 class="sub">Next</h3><p style="color:var(--soft)">Continue to <a href="index.html">the project index</a>, or <a href="../contact.html">get in touch</a>.</p>
+    <p style="color:var(--soft);font-size:14.5px">Every figure on this page is read from the project’s own test-result files when the site is built, so a number cannot drift away from the run that produced it.</p></div>
+  </div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap row">
+  <div>Islam Karam — performance marketing, measurement and analytics. Built and tested, 2026.</div>
+  <div><a href="../contact.html">Contact</a> · <a href="../projects/index.html">Projects</a> · <a href="https://github.com/eslamkaram-eg">GitHub</a></div>
+</div></footer>
+<script src="../assets/js/site.js"></script>
+</body></html>
