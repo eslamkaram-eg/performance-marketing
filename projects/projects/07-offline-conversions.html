@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline conversion tracking — Islam Karam</title>
+<meta name="description" content="The full cycle from ad click to closed-won patient, with the CRM stages sent back to Google Ads and Meta so bidding optimises for patients instead of form fills.">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head><body>
+<header class="site"><div class="wrap nav">
+  <a class="brand" href="../index.html"><span class="mark">IK</span> Islam Karam</a>
+  <span class="sp"></span>
+  <a class="link" href="../index.html">Home</a><a class="link on" href="../projects/index.html">Projects</a><a class="link" href="../about.html">About</a><a class="link" href="../contact.html">Contact</a>
+  <a class="btn btn-primary btn-sm" href="../assets/docs/Islam_Karam_CV.pdf">CV (PDF)</a>
+  <button class="menu-btn" aria-label="Menu">Menu</button>
+</div></header>
+<main>
+<section class="phero"><div class="wrap">
+  <p class="crumbs"><a href="../index.html">Home</a> / <a href="index.html">Projects</a> / Project 07</p>
+  <p class="eyebrow">Project 07</p>
+  <h1>Offline conversion tracking</h1>
+  <p class="lead">The full cycle from ad click to closed-won patient, with the CRM stages sent back to Google Ads and Meta so bidding optimises for patients instead of form fills.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="../demos/07-offline/reports/VALIDATION-REPORT.md">Open the work</a>
+    <a class="btn btn-ghost" href="index.html">All projects</a>
+    <span class="badge ok" style="align-self:center">Built and tested</span>
+  </div>
+  <div class="tags"><span class="tag">offline conversions</span><span class="tag">Google Ads upload</span><span class="tag">Meta CAPI</span><span class="tag">hashing</span><span class="tag">dedupe</span><span class="tag">validation</span></div>
+</div></section>
+
+<section style="padding-top:14px"><div class="wrap"><div class="grid2">
+  <div>
+    <h3 class="sub">What was built</h3>
+    <ul class="list"><li>Google Ads upload file in the exact column order the platform expects (click ID, conversion name, time with offset, value, currency, order ID), plus Meta Conversions API payloads with action_source physical_store.</li><li>A row is only sent if it can be matched: no click ID and no hashable identifier means the row is logged as skipped with a reason instead of disappearing.</li><li>Sixteen validation checks run on every build: hashes are 64 hex characters, times carry the +03:00 offset, no duplicate conversion per lead and event, no raw email, phone or name anywhere in the outputs.</li><li>The lead ID is the order ID, so re-running the file cannot double-count a conversion.</li></ul>
+  </div>
+  <div>
+    <h3 class="sub">What the run produced</h3>
+    <dl class="kv"><dt>Google Ads rows written</dt><dd>7</dd><dt>Meta CAPI events written</dt><dd>60</dd><dt>Rows skipped with a reason</dt><dd>18</dd><dt>Checks: pipeline validation / independent</dt><dd>16 / 19</dd></dl>
+    <div class="note" style="margin-top:22px"><b>What is real and what is not.</b> Nothing was uploaded: an upload needs the client’s Google Ads account and OAuth connection. The file format, the payload shape and the validation are real; the account is not. Of 20 qualified patients in the sample, only 7 carried a Google click ID, and that ratio is the honest cost of buying across several platforms.</div>
+  </div>
+</div></div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="section-head"><h3 class="sub" style="font-size:24px">Screenshots from the actual run</h3></div>
+  <figure style="margin-bottom:24px"><img src="../assets/img/p07-pipeline.svg" alt="The cycle: the platform only saw the lead, so the pipeline sends the later stages back to it." loading="lazy"><figcaption>The cycle: the platform only saw the lead, so the pipeline sends the later stages back to it.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap">
+  <div class="grid2">
+    <div><h3 class="sub">Documentation</h3><ul class="list"><li><a href="../demos/07-offline/docs/SPEC.md">Specification</a></li><li><a href="../demos/07-offline/reports/VALIDATION-REPORT.md">Validation report</a></li></ul></div>
+    <div><h3 class="sub">Next</h3><p style="color:var(--soft)">Continue to <a href="index.html">the project index</a>, or <a href="../contact.html">get in touch</a>.</p>
+    <p style="color:var(--soft);font-size:14.5px">Every figure on this page is read from the project’s own test-result files when the site is built, so a number cannot drift away from the run that produced it.</p></div>
+  </div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap row">
+  <div>Islam Karam — performance marketing, measurement and analytics. Built and tested, 2026.</div>
+  <div><a href="../contact.html">Contact</a> · <a href="../projects/index.html">Projects</a> · <a href="https://github.com/eslamkaram-eg">GitHub</a></div>
+</div></footer>
+<script src="../assets/js/site.js"></script>
+</body></html>
