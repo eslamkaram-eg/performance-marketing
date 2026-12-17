@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketing automation system — Islam Karam</title>
+<meta name="description" content="One n8n workflow that takes a lead from a form to a classified, de-duplicated sheet row, a CRM status, a team alert, a day 1/3/7 follow-up and a daily report — run end to end on 15 synthetic leads.">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head><body>
+<header class="site"><div class="wrap nav">
+  <a class="brand" href="../index.html"><span class="mark">IK</span> Islam Karam</a>
+  <span class="sp"></span>
+  <a class="link" href="../index.html">Home</a><a class="link on" href="../projects/index.html">Projects</a><a class="link" href="../about.html">About</a><a class="link" href="../contact.html">Contact</a>
+  <a class="btn btn-primary btn-sm" href="../assets/docs/Islam_Karam_CV.pdf">CV (PDF)</a>
+  <button class="menu-btn" aria-label="Menu">Menu</button>
+</div></header>
+<main>
+<section class="phero"><div class="wrap">
+  <p class="crumbs"><a href="../index.html">Home</a> / <a href="index.html">Projects</a> / Project 04</p>
+  <p class="eyebrow">Project 04</p>
+  <h1>Marketing automation system</h1>
+  <p class="lead">One n8n workflow that takes a lead from a form to a classified, de-duplicated sheet row, a CRM status, a team alert, a day 1/3/7 follow-up and a daily report — run end to end on 15 synthetic leads.</p>
+  <div class="actions">
+    <a class="btn btn-primary" href="../demos/04-automation/index.html">Open the work</a>
+    <a class="btn btn-ghost" href="index.html">All projects</a>
+    <span class="badge ok" style="align-self:center">Built and tested</span>
+  </div>
+  <div class="tags"><span class="tag">n8n</span><span class="tag">lead scoring</span><span class="tag">de-duplication</span><span class="tag">CRM workflow</span><span class="tag">follow-up</span><span class="tag">reporting</span></div>
+</div></section>
+
+<section style="padding-top:14px"><div class="wrap"><div class="grid2">
+  <div>
+    <h3 class="sub">What was built</h3>
+    <ul class="list"><li>Eight modules: capture, validation, de-duplication, classification with a transparent score, Google Sheets, CRM status, notifications, and follow-up plus a daily report.</li><li>The classification is auditable: a buying signal in the message scores +2, a company name +1, a referral source +1, a message over 60 characters +1, and three points or more is a serious lead.</li><li>Test run on 15 synthetic leads: 10 accepted, 3 rejected (2 spam, 1 without a name), 2 duplicates caught, 7 classified as serious, 7 notifications sent, 70 % of accepted leads ready to buy.</li><li>The importable workflow (16 nodes) and the run output are published, so the logic can be inspected instead of taken on trust.</li></ul>
+  </div>
+  <div>
+    <h3 class="sub">What the run produced</h3>
+    <dl class="kv"><dt>Leads in the test run</dt><dd>15</dd><dt>Accepted / rejected / duplicates</dt><dd>10 / 3 / 2</dd><dt>Serious leads / ready to buy</dt><dd>7 / 70 %</dd><dt>Modules in the workflow</dt><dd>8</dd></dl>
+    <div class="note" style="margin-top:22px"><b>What is real and what is not.</b> The workflow and the run output are real and were tested end to end. The 15 leads are synthetic: no customer data was used. The page is published inside this portfolio under my own name.</div>
+  </div>
+</div></div></section>
+
+<section class="alt"><div class="wrap">
+  <div class="section-head"><h3 class="sub" style="font-size:24px">Screenshots from the actual run</h3></div>
+  <figure style="margin-bottom:24px"><img src="../assets/img/p04-run.jpg" alt="The test-run output: 15 leads in, 10 accepted, 3 rejected with the reason for each, 2 duplicates caught." loading="lazy"><figcaption>The test-run output: 15 leads in, 10 accepted, 3 rejected with the reason for each, 2 duplicates caught.</figcaption></figure><figure style="margin-bottom:24px"><img src="../assets/img/p04-sheet.jpg" alt="What lands in the sheet: one row per accepted lead, class and score visible, CRM status on the same row." loading="lazy"><figcaption>What lands in the sheet: one row per accepted lead, class and score visible, CRM status on the same row.</figcaption></figure><figure style="margin-bottom:24px"><img src="../assets/img/p04-pipeline.jpg" alt="The eight modules as they are wired in the workflow." loading="lazy"><figcaption>The eight modules as they are wired in the workflow.</figcaption></figure>
+</div></section>
+
+<section><div class="wrap">
+  <div class="grid2">
+    <div><h3 class="sub">Documentation</h3><ul class="list"><li><a href="../demos/04-automation/workflow.json">Workflow JSON (16 nodes)</a></li></ul></div>
+    <div><h3 class="sub">Next</h3><p style="color:var(--soft)">Continue to <a href="index.html">the project index</a>, or <a href="../contact.html">get in touch</a>.</p>
+    <p style="color:var(--soft);font-size:14.5px">Every figure on this page is read from the project’s own test-result files when the site is built, so a number cannot drift away from the run that produced it.</p></div>
+  </div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap row">
+  <div>Islam Karam — performance marketing, measurement and analytics. Built and tested, 2026.</div>
+  <div><a href="../contact.html">Contact</a> · <a href="../projects/index.html">Projects</a> · <a href="https://github.com/eslamkaram-eg">GitHub</a></div>
+</div></footer>
+<script src="../assets/js/site.js"></script>
+</body></html>
